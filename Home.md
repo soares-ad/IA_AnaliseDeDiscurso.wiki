@@ -1,1 +1,1 @@
-Welcome to the IA_AnaliseDeDiscurso wiki!
+Bem-vindo a nossa wiki!
